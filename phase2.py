@@ -521,7 +521,8 @@ def main(data_dir=".", out_dir="."):
         sweep_csv = os.path.join(out_dir, "phase2_k_sweep.csv")
         sweep.to_csv(sweep_csv, index=False)
         print(f"\nSaved: {sweep_csv}")
-        print(f"Saved: {plot_k_sweep(sweep, bt['ret'], out_dir)}")
+        bench_test_avg = float(bench[test].mean() * 12)
+        print(f"Saved: {plot_k_sweep(sweep, bench_test_avg, out_dir)}")
 
 
 if __name__ == "__main__":

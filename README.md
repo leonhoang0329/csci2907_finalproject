@@ -97,7 +97,7 @@ The program checks the limits before solving. If they contradict each other, it 
 
 ## 4. The final program: `optimize.py`
  
-**What it is:** a single program that runs Phase 1 and Phase 2 back to back and prints the finished portfolio. It's standalone: it needs only the three CSV files in the same folder, not `phase1.py` or `phase2.py`, and those don't need to be run first.
+**What it is:** a single program that runs Phase 1 and Phase 2 back to back and prints the finished portfolio. It imports `phase1.py` and `phase2.py` (so we keep those two files and the three CSV files in the same folder), but don't need to run `phase1.py` or `phase2.py` first.
  
 **How it runs:**
 1. **Phase 1 questions:** the same as `phase1.py`. Pick a preset or custom values, then enter the portfolio value, the stock, bond and cash limits, any per-asset limits, and the risk limit (MAD). The program checks that the limits can all be met and shows the risk range before asking for the MAD limit.
